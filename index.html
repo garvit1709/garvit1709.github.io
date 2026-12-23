@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Garvit Pareta, UI/UX Portfolio</title>
+<meta name="claude:search" content="A one-page UI/UX portfolio for Garvit Pareta with a redesign case study of a student records app, plus skills, internship, education and certificates. A button reveals a layout grid. Light and dark.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f6fb;--ink:#191a3a;--mute:#54567a;--line:#d5d8ea;--blue:#2f3fd1;--on:#fff;--sun:#ffc43d;--sunink:#191a3a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14152b;--ink:#eef0ff;--mute:#aeb1d6;--line:#31335a;--blue:#9aa6ff;--on:#14152b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14152b;--ink:#eef0ff;--mute:#aeb1d6;--line:#31335a;--blue:#9aa6ff;--on:#14152b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+main{max-width:62rem;margin:auto;padding:0 1.25rem;position:relative}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 .6rem}
+h1{font-size:clamp(3rem,13vw,7.5rem);font-weight:800;letter-spacing:-.035em;line-height:.95}
+h2{font-size:1.9rem}h3{font-size:1.3rem}p{margin:.3rem 0 1rem;max-width:62ch}
+a{color:var(--blue);text-underline-offset:3px}:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding:1.25rem 0}
+header{padding:3rem 0 4rem}.lead{font-size:1.3rem;color:var(--mute)}
+.btn{display:inline-block;font:600 1rem Figtree,system-ui,sans-serif;padding:.7rem 1.2rem;margin:0 .5rem .6rem 0;border-radius:8px;border:2px solid var(--blue);background:transparent;color:var(--blue);text-decoration:none;cursor:pointer}
+.fill{background:var(--blue);color:var(--on)}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+.feature{background:var(--sun);color:var(--sunink);padding:2rem;border-radius:20px;margin-bottom:2rem}
+.feature a{color:var(--sunink);font-weight:600}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(18rem,100%),1fr));gap:1.5rem 3rem}
+.mute{color:var(--mute)}
+.grid-on main::after{content:"";position:absolute;inset:0 1.25rem;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(255,70,130,.13) 0 calc((100% - 5*16px)/6),transparent 0 calc((100% - 5*16px)/6 + 16px))}
+.grid-on main :is(h1,h2,h3,p,.btn){outline:1px dashed #e8447f}
+.f{display:flex;flex-wrap:wrap;gap:.75rem}.f label{flex:1 1 10rem;font-weight:600}.f input{display:block;width:100%;padding:.5rem;border:1px solid #191a3a;border-radius:6px;background:#fff;color:#191a3a}.act{font-weight:600;margin-left:1rem;color:#2f3fd1}.del{color:#a3143c}.toast{background:#191a3a;color:#fff;padding:.6rem 1rem;border-radius:8px}.toast b{margin-left:1rem;color:#ffc43d}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Sections"><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+<header>
+<h1>Garvit<br>Pareta</h1>
+<p class="lead">UI/UX and frontend developer in the making. I’m a final-year Computer Science student at JECRC University, Jaipur, designing with the build in mind.</p>
+<a class="btn fill" href="#contact">Contact me</a>
+<button class="btn" id="g" aria-pressed="false">Show layout grid</button>
+</header>
+<section id="work">
+<h2>Case study: Student Management System</h2>
+<p>I built a small web app to add and delete student records using HTML, CSS and JavaScript. This is a self-review of it and a redesign concept. The redesign isn’t built or user-tested yet.</p>
+<div class="row">
+<div><h3>Current problems</h3><ul><li>Delete is instant, with no undo</li><li>Delete and Add look the same</li><li>Records can’t be edited</li><li>Placeholders are the only field labels</li><li>A pop-up error doesn’t name the missing field</li><li>No mobile layout or search</li></ul></div>
+<div><h3>Proposed changes</h3><ul><li>Offer Undo after deleting</li><li>Style Delete differently from Add</li><li>Add editing in place</li><li>Keep field labels visible</li><li>Show errors beside the form</li><li>Add search and a phone layout</li></ul></div>
+</div>
+<div class="feature" aria-label="Redesign concept">
+<h3>Redesign concept</h3>
+<div class="f"><label>Roll number<input></label><label>Name<input></label><label>Course<input></label></div>
+<p><b>101</b> Sample student, CSE <span class="act">Edit</span> <span class="act del">Delete</span></p>
+<p class="toast">Student deleted <b>Undo</b></p>
+</div>
+<p><b>Next:</b> test with five classmates: add a student, fix a typo, find a record and recover a deleted one.</p>
+<p><a href="https://garvit1709.github.io/student-management-system/" target="_blank" rel="noopener">Open the current version</a></p>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<div class="row">
+<div><h3>Interface design</h3><p>Responsive web design, reusable UI components</p></div>
+<div><h3>Frontend</h3><p>HTML5, CSS3, JavaScript, React.js</p></div>
+<div><h3>Languages and data</h3><p>C++, Java, Python, SQL, MySQL, REST APIs, Node.js</p></div>
+<div><h3>Tools</h3><p>Git, GitHub, VS Code, Vercel, Render, Google Cloud, prompt engineering, LLM-assisted development</p></div>
+<div><h3>Fundamentals</h3><p>Data structures and algorithms, OOP, DBMS, computer networks, operating systems, SDLC</p></div>
+</div>
+</section>
+<section id="background">
+<h2>Background</h2>
+<div class="row">
+<div>
+<h3>Software Developer Intern</h3>
+<p>Agnirva.com Learning Network, remote, July 2025. Worked on practical tasks in application logic and development workflows.</p>
+<h3>Certificates</h3>
+<p><a href="https://bit.ly/433gMEm" target="_blank" rel="noopener">Adobe India Hackathon</a>, August 2025<br><a href="https://www.futureskillsprime.in/iDH/user/credential/view/32914-5dbcc3e4-64f8-11f1-9954-005056b48b54" target="_blank" rel="noopener">Digital Edge 101</a>, June 2026</p>
+</div>
+<div>
+<h3>B.Tech, Computer Science</h3>
+<p>JECRC University, 2023 to 2027<br>CGPA 8.56 out of 10</p>
+<h3>School</h3>
+<p>Jawahar Navodaya Vidyalaya, Atru<br>Class 12: 83.8% (2022)<br>Class 10: 92.2% (2020)</p>
+</div>
+</div>
+</section>
+<section id="contact">
+<h2>Let’s talk</h2>
+<p class="mute">I’m open to UI/UX and frontend roles, and I welcome design feedback.</p>
+<a class="btn fill" href="mailto:paretagarvit@gmail.com">paretagarvit@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/garvitpareta" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/garvit1709" target="_blank" rel="noopener">GitHub</a>
+</section>
+</main>
+<script>
+const g=document.getElementById('g');
+g.onclick=()=>{const on=document.body.classList.toggle('grid-on');g.setAttribute('aria-pressed',on);g.textContent=on?'Hide layout grid':'Show layout grid'};
+</script>
+</body>
+</html>
